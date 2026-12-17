@@ -1,6 +1,6 @@
-# Reckkless Clothing
+# Reckkless Cloting
 
-A responsive, single-page brand and lead-generation website for Reckkless Clothing, a fashion label based in Serampore, Hooghly, West Bengal. The site introduces the brand, showcases fashion collections and sample products, and gives customers ways to enquire, request a callback, or start a WhatsApp conversation.
+A responsive, single-page brand and lead-generation website for Reckkless Cloting, a fashion label based in Serampore, Hooghly, West Bengal. The site introduces the brand, showcases fashion collections and sample products, and gives customers ways to enquire, request a callback, or start a WhatsApp conversation.
 
 > **Before publishing:** the supplied phone/WhatsApp number, Gmail contact, Instagram profile, and store location link are configured. Replace the Facebook link, sample testimonials/statistics, and any remaining placeholder business details with verified information. Product names and image selections are showcase content, not a live inventory or ecommerce catalogue.
 
@@ -20,7 +20,7 @@ A responsive, single-page brand and lead-generation website for Reckkless Clothi
 
 ## Features
 
-- Premium dark fashion-brand styling with gold accents and responsive desktop/mobile layouts.
+- Premium monochrome fashion-brand styling with responsive desktop/mobile layouts.
 - Hero banner and brand story, location, brand statistics, six collection cards, and twelve sample product cards.
 - Product and collection inquiry links with prefilled WhatsApp messages.
 - Benefits, fashion gallery, six sample customer testimonials, and an Instagram-style image grid.

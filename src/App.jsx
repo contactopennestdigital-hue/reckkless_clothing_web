@@ -16,7 +16,7 @@ const STORE_URL = 'https://share.google/k5d6C86trKYbiju99'
 const WHATSAPP_SHARE_URL = `https://web.whatsapp.com/send/?text=${encodeURIComponent(STORE_URL)}`
 const SCRIPT_URL = import.meta.env.VITE_GOOGLE_APPS_SCRIPT_URL || ''
 
-const whatsappUrl = (message = 'Hello Reckkless Clothing, I would like to know more.') =>
+const whatsappUrl = (message = 'Hello Reckkless Cloting, I would like to know more.') =>
   `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`
 
 const collections = [
@@ -31,7 +31,7 @@ const collections = [
 const productNames = [
   'Midnight Oversized Tee', 'Sandstone Box Tee', 'Core Black Oversized', 'Urban Graphic Tee',
   'Forest Premium Tee', 'Ivory Heavyweight Tee', 'Monochrome Street Tee', 'Clay Washed Tee',
-  'Noir Essential Tee', 'Weekend Graphic Tee', 'Studio White Tee', 'Reckless Heritage Tee',
+  'Noir Essential Tee', 'Weekend Graphic Tee', 'Studio White Tee', 'Reckkless Heritage Tee',
 ]
 
 const testimonials = [
@@ -87,7 +87,7 @@ function App() {
       form.reset()
       setInquiryStatus({
         type: 'success',
-        message: 'Thank you for contacting Reckkless Clothing. We have received your inquiry and will get back to you shortly.',
+        message: 'Thank you for contacting Reckkless Cloting. We have received your inquiry and will get back to you shortly.',
       })
     } catch {
       setInquiryStatus({ type: 'error', message: 'Something went wrong. Please try again or contact us on WhatsApp.' })
@@ -130,9 +130,9 @@ function App() {
   return (
     <>
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="Reckkless Clothing home">
+        <a className="brand" href="#top" aria-label="Reckkless Cloting home">
           <span className="brand-mark">R</span>
-          <span>RECKKLESS<small>CLOTHING</small></span>
+          <span>RECKKLESS<small>CLOTING</small></span>
         </a>
         <nav className={menuOpen ? 'nav open' : 'nav'} aria-label="Main navigation">
           <a href="#collections" onClick={closeMenu}>Collections</a>
@@ -150,11 +150,11 @@ function App() {
 
       <main id="top">
         <section className="hero-section">
-          <img className="hero-image" src={images.hero} alt="Premium streetwear fashion by Reckkless Clothing" fetchPriority="high" />
+          <img className="hero-image" src={images.hero} alt="Premium streetwear fashion by Reckkless Cloting" fetchPriority="high" />
           <div className="hero-overlay" />
           <div className="hero-content">
             <p className="eyebrow">SERAMPORE · WEST BENGAL</p>
-            <h1>Wear Your<br /><em>Reckless</em> Side.</h1>
+            <h1>Fashion For<br /><em>the Fearless</em></h1>
             <p className="hero-copy">Premium streetwear made for those who refuse to blend in.</p>
             <div className="hero-actions">
               <a className="button button-gold" href="#collections">Explore Collection <FiArrowRight /></a>
@@ -173,13 +173,13 @@ function App() {
           <div className="section-label">01 — Our Story</div>
           <div className="about-grid">
             <div className="about-image-wrap">
-              <img src={images.about} alt="Reckkless Clothing lifestyle" loading="lazy" />
+              <img src={images.about} alt="Reckkless Cloting lifestyle" loading="lazy" />
               <div className="image-badge"><strong>R</strong><span>EST. SERAMPORE</span></div>
             </div>
             <div className="about-copy">
               <p className="eyebrow dark">ROOTED IN SERAMPORE</p>
               <h2>Made for the bold.<br />Built for <em>everyday.</em></h2>
-              <p>Reckkless Clothing was born with a simple belief: great style should be expressive, comfortable and accessible. From our roots in Serampore, we create fashion that carries the energy of West Bengal into a confident new era.</p>
+              <p>Reckkless Cloting was born with a simple belief: great style should be expressive, comfortable and accessible. From our roots in Serampore, we create fashion that carries the energy of West Bengal into a confident new era.</p>
               <p>Every drop blends modern silhouettes, considered details and quality fabrics—because standing out should feel natural.</p>
               <a className="text-link" href="#contact">Discover our philosophy <FiArrowRight /></a>
             </div>
@@ -223,12 +223,12 @@ function App() {
                 <div className="product-image">
                   <img src={images.products[index]} alt={name} loading="lazy" />
                   {index < 3 && <span className="product-tag">NEW</span>}
-                  <a className="product-heart" href={whatsappUrl(`Hello, I am interested in ${name} from Reckkless Clothing.`)} target="_blank" rel="noreferrer" aria-label={`Inquire about ${name}`}><FiHeart /></a>
+                  <a className="product-heart" href={whatsappUrl(`Hello, I am interested in ${name} from Reckkless Cloting.`)} target="_blank" rel="noreferrer" aria-label={`Inquire about ${name}`}><FiHeart /></a>
                 </div>
                 <div className="product-meta">
                   <p>{index % 3 === 0 ? 'Streetwear' : index % 3 === 1 ? 'Premium Cotton' : 'Oversized Fit'}</p>
                   <h3>{name}</h3>
-                  <a href={whatsappUrl(`Hello, I am interested in ${name} from Reckkless Clothing.`)} target="_blank" rel="noreferrer">
+                  <a href={whatsappUrl(`Hello, I am interested in ${name} from Reckkless Cloting.`)} target="_blank" rel="noreferrer">
                     Inquire Now <FiArrowRight />
                   </a>
                 </div>
@@ -360,24 +360,24 @@ function App() {
               <div><FiPhone /><p><strong>Phone</strong><span>{PHONE}</span></p></div>
             </div>
           </div>
-          <iframe title="Reckkless Clothing location map" loading="lazy" src="https://www.google.com/maps?q=Reckkless%20Clothing%2C%20Serampore%2C%20Hooghly%2C%20West%20Bengal&output=embed" referrerPolicy="no-referrer-when-downgrade" />
+          <iframe title="Reckkless Cloting location map" loading="lazy" src="https://www.google.com/maps?q=Reckkless%20Cloting%2C%20Serampore%2C%20Hooghly%2C%20West%20Bengal&output=embed" referrerPolicy="no-referrer-when-downgrade" />
         </section>
       </main>
 
       <footer>
         <div className="footer-main">
           <div>
-            <a className="brand" href="#top"><span className="brand-mark">R</span><span>RECKKLESS<small>CLOTHING</small></span></a>
+            <a className="brand" href="#top"><span className="brand-mark">R</span><span>RECKKLESS<small>CLOTING</small></span></a>
             <p>Premium streetwear made with attitude, rooted in Serampore.</p>
           </div>
           <div><h3>Explore</h3><a href="#collections">Collections</a><a href="#products">New Arrivals</a><a href="#about">Our Story</a></div>
           <div><h3>Contact</h3><a href={`tel:${PHONE}`}>{PHONE}</a><a href={`mailto:${EMAIL}`}>{EMAIL}</a><a href={whatsappUrl()} target="_blank" rel="noreferrer">WhatsApp</a></div>
           <div><h3>Follow</h3><a href={INSTAGRAM_URL} target="_blank" rel="noreferrer"><FiInstagram /> Instagram</a><a href="https://facebook.com" target="_blank" rel="noreferrer"><FiFacebook /> Facebook</a><a href={whatsappUrl()} target="_blank" rel="noreferrer"><FaWhatsapp /> WhatsApp</a></div>
         </div>
-        <div className="footer-bottom"><span>© Reckkless Clothing. All Rights Reserved.</span><span>Serampore · West Bengal</span></div>
+        <div className="footer-bottom"><span>© Reckkless Cloting. All Rights Reserved.</span><span>Serampore · West Bengal</span></div>
       </footer>
 
-      <a className="floating-whatsapp" href={whatsappUrl('Hello Reckkless Clothing, I would like to place an inquiry.')} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp"><FaWhatsapp /></a>
+      <a className="floating-whatsapp" href={whatsappUrl('Hello Reckkless Cloting, I would like to place an inquiry.')} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp"><FaWhatsapp /></a>
     </>
   )
 }
