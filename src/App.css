@@ -271,6 +271,30 @@ footer,
   color: #111111;
 }
 
+.section.light h2 em,
+.section.light h2 em,
+.about-copy h2 em,
+.store h2 em,
+.dark-heading h2 em {
+  color: #111111;
+}
+
+.section.light .eyebrow,
+.section.light .eyebrow.dark,
+.dark-heading .eyebrow,
+.about-copy .eyebrow,
+.instagram-heading .eyebrow,
+.store .eyebrow {
+  color: #555555;
+}
+
+.about-copy>p:not(.eyebrow),
+.stats span,
+.product-meta>p,
+.store-details span {
+  color: #4f4f4f;
+}
+
 .eyebrow.dark { color: #555555; }
 .marquee b { color: #111111; }
 .text-link { color: #111111; }
@@ -287,3 +311,285 @@ footer,
 .callback button { background: #111111; color: #ffffff; }
 .store-details a { color: #111111; }
 .footer-main>div:first-child p { color: #aaaaaa; }
+
+/* Premium editorial typography and coordinated accent inks */
+:root {
+  --accent-coral: #ff6b78;
+  --accent-lilac: #b89cff;
+  --accent-sky: #74b8ff;
+  --accent-mint: #6ed9b1;
+  --accent-amber: #e8b86d;
+  --accent-warm-red: #a33c50;
+  --accent-violet: #6947a8;
+  --accent-blue: #315d99;
+}
+
+body {
+  font-family: "Manrope", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.brand,
+.nav,
+.eyebrow,
+.button,
+.marquee,
+.section-label,
+.stats span,
+.product-meta,
+.testimonial,
+.footer-main,
+.callback,
+.inquiry-form {
+  font-family: "Manrope", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.hero-content h1,
+.about-copy h2,
+.section-heading h2,
+.instagram-heading h2,
+.inquiry h2,
+.store h2,
+.callback h2,
+.collection-info h3,
+.product-meta h3,
+.benefit h3,
+.testimonial>p {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.hero-content h1 em {
+  color: var(--accent-coral);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, .22);
+}
+
+.hero-copy {
+  color: #f1f1f1;
+  font-weight: 500;
+}
+
+.hero-content .eyebrow {
+  color: var(--accent-sky);
+}
+
+.brand small {
+  color: var(--accent-coral);
+}
+
+.nav a:hover {
+  color: var(--accent-sky);
+}
+
+.marquee {
+  background: #ffffff;
+  color: #111111;
+}
+
+.marquee span:nth-of-type(1),
+.marquee span:nth-of-type(3) {
+  color: var(--accent-warm-red);
+}
+
+.marquee span:nth-of-type(2),
+.marquee span:nth-of-type(4) {
+  color: var(--accent-blue);
+}
+
+.marquee b {
+  color: #111111;
+}
+
+.about-copy .eyebrow,
+.instagram-heading .eyebrow,
+.store .eyebrow,
+.gallery .eyebrow,
+.dark-heading .eyebrow {
+  color: var(--accent-warm-red);
+}
+
+.about-copy h2 em {
+  color: var(--accent-violet);
+}
+
+.about-copy>p:not(.eyebrow) {
+  color: #474747;
+  font-size: 16px;
+}
+
+.stats strong {
+  color: var(--accent-violet);
+}
+
+.stats span {
+  color: #565656;
+  font-weight: 700;
+}
+
+.collections .eyebrow,
+.testimonials .eyebrow,
+.inquiry .eyebrow,
+.why .eyebrow {
+  color: var(--accent-sky);
+}
+
+.collections .section-heading h2 em {
+  color: var(--accent-coral);
+}
+
+.collections .text-link {
+  color: #ffffff;
+}
+
+.collection-info h3 {
+  color: #ffffff;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, .7);
+}
+
+.collection-info p {
+  color: #f2f2f2;
+  font-weight: 500;
+}
+
+.collection-info a {
+  color: var(--accent-amber);
+}
+
+.products .eyebrow {
+  color: var(--accent-warm-red);
+}
+
+.products .section-heading h2 em,
+.gallery .section-heading h2 em,
+.instagram-heading h2 {
+  color: var(--accent-violet);
+}
+
+.product-meta>p {
+  color: var(--accent-blue);
+  font-weight: 800;
+}
+
+.product-meta h3 {
+  color: #161616;
+}
+
+.product-card:nth-child(3n + 1) .product-meta>p { color: var(--accent-warm-red); }
+.product-card:nth-child(3n + 2) .product-meta>p { color: var(--accent-blue); }
+.product-card:nth-child(3n) .product-meta>p { color: #397f66; }
+
+.product-meta a {
+  color: #111111;
+}
+
+.product-meta a:hover {
+  color: var(--accent-violet);
+}
+
+.why .section-heading h2 em {
+  color: var(--accent-mint);
+}
+
+.benefit>svg {
+  color: var(--accent-sky);
+}
+
+.benefit:nth-child(2n) > svg {
+  color: var(--accent-mint);
+}
+
+.benefit:nth-child(3n) > svg {
+  color: var(--accent-amber);
+}
+
+.benefit h3 {
+  color: #ffffff;
+}
+
+.benefit p {
+  color: #c7c7c7;
+}
+
+.testimonials .section-heading h2 em {
+  color: var(--accent-coral);
+}
+
+.stars,
+.stars svg {
+  color: var(--accent-amber);
+  fill: var(--accent-amber);
+}
+
+.testimonial strong {
+  color: var(--accent-lilac);
+}
+
+.testimonial div:last-child span {
+  color: #bdbdbd;
+}
+
+.inquiry h2 em {
+  color: var(--accent-coral);
+}
+
+.inquiry-intro>p:not(.eyebrow) {
+  color: #d4d4d4;
+}
+
+.contact-lines a,
+.contact-lines span {
+  color: #eeeeee;
+  font-weight: 600;
+}
+
+.contact-lines svg {
+  color: var(--accent-sky);
+}
+
+.inquiry-form label {
+  color: #252525;
+  font-weight: 800;
+}
+
+.inquiry-form input::placeholder,
+.inquiry-form textarea::placeholder {
+  color: #777777;
+  opacity: 1;
+}
+
+.callback {
+  background: #f4efe8;
+  border-top: 1px solid #dad3c8;
+  border-bottom: 1px solid #dad3c8;
+}
+
+.callback .eyebrow {
+  color: var(--accent-warm-red);
+}
+
+.callback h2 {
+  color: #111111;
+}
+
+.store h2 em {
+  color: var(--accent-blue);
+}
+
+.store-details strong {
+  color: var(--accent-warm-red);
+  font-weight: 800;
+}
+
+.store-details span {
+  color: #555555;
+}
+
+.store-details a {
+  color: var(--accent-blue);
+}
+
+.footer-main h3 {
+  color: var(--accent-sky);
+}
+
+.footer-main>div:not(:first-child) a:hover {
+  color: var(--accent-coral);
+}
